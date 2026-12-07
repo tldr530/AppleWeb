@@ -55,10 +55,10 @@
 
 .buttons {
   /* width: 100%; */
-  height: 42px;
+  height: 62px;
   display: flex;
   gap: 13px;
-  margin-top: 18px;
+  padding-top: 18px;
 }
 
 .button1 {
@@ -130,6 +130,10 @@
 
   .body {
     font-size: 20px;
+  }
+
+  .buttons {
+    height: 56px;
   }
 
   .button1 {
