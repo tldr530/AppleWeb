@@ -6,6 +6,106 @@
   font-family: inter;
 }
 
+/* ---------------HEADER--------------- */
+
+.header {
+  width: 100%;
+  height: 44px;
+  background-color: #161617f0;
+  display: flex;
+  justify-content: center;
+}
+
+.header-select {
+  width: 1024px;
+  padding: 0 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.section {
+  width: 955px;
+  display: flex;
+  justify-content: space-around;
+}
+
+.slct_txt {
+  color: #ffffffd1;
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.icons {
+  display: flex;
+}
+
+.info {
+  width: 100%;
+  height: 46px;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #ffffff;
+}
+
+.info-txt {
+  color: #1d1d1f;
+  font-size: 14px;
+  font-weight: 400;
+  text-align: center;
+}
+
+.small1 {
+  font-size: 11.6px;
+}
+
+/* ----icons----- */
+
+.icon-apple {
+  width: 17px;
+  height: 44px;
+  background-image: url(./images/icon-apple.png);
+  background-size: auto;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.icons {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.icon-search {
+  width: 17px;
+  height: 44px;
+  background-image: url(./images/icon-search.png);
+  background-size: auto;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.icon-store {
+  width: 17px;
+  height: 44px;
+  background-image: url(./images/icon-store.png);
+  background-size: auto;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.icon-menu {
+  width: 17px;
+  height: 44px;
+  background-image: url(./images/icon-menu.png);
+  background-size: auto;
+  background-repeat: no-repeat;
+  background-position: center;
+  display: none;
+}
+
 /* ---------------INTRTO--------------- */
 
 .intro {
@@ -37,20 +137,14 @@
 .title {
   font-size: 56px;
   font-weight: 600;
+  text-align: center;
 }
 
 .body {
   font-size: 28px;
   font-weight: 400;
   margin-top: 6px;
-}
-
-.white {
-  color: #f5f5f7;
-}
-
-.black {
-  color: #1d1d1f;
+  text-align: center;
 }
 
 .buttons {
@@ -81,9 +175,160 @@
   font-weight: 400;
 }
 
+/* -----------CARDS-------------- */
+
+.cards-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.card {
+  height: 580px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 43px;
+}
+
+.imac {
+  background-image: url(./images/cards-imac.png);
+}
+
+.iphone {
+  background-image: url(./images/cards-iphone18.png);
+}
+
+.homepod {
+  background-image: url(./images/cards-homepod.png);
+}
+
+.watch {
+  background-image: url(./images/cards-iwatch.png);
+}
+
+.upgrade {
+  background-image: url(./images/cards-upgrade.png);
+}
+
+.icard {
+  background-image: url(./images/cards-card.png);
+}
+
+.card-title {
+  font-size: 40px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.card-body {
+  font-size: 21px;
+  font-weight: 400;
+  margin-top: 5px;
+  text-align: center;
+}
+
+.card-highlight {
+  font-size: 13px;
+  font-weight: 700;
+  margin-top: 3px;
+}
+
+.card-buttons {
+  height: 51px;
+  display: flex;
+  gap: 11px;
+  padding-top: 15px;
+}
+
+.card-button1 {
+  padding: 0 16px;
+  background-color: #0071e3;
+  color: white;
+  border: none;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.card-button2 {
+  padding: 0 26px;
+  background: none;
+  color: #2997ff;
+  border: 1px solid #2997ff;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+/* ------------------SLIDE----------------- */
+
+.slide-container {
+  width: 100%;
+  height: 756px;
+  padding: 62px 0 45px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+/* -----TITLE----- */
+
+.slide-title {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.slide-text {
+  color: #1d1d1f;
+  font-size: 48px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.sliders {
+  width: 100%;
+  padding: 34px 120px 12px 120px;
+  display: flex;
+  justify-content: start;
+  gap: 18px;
+  overflow-x: auto;
+}
+
+.slide {
+  width: 980px;
+  height: 524px;
+  background-size: cover;
+  background-position: center;
+  flex-shrink: 0;
+}
+
+.nocturne {
+  background-image: url(./images/slide-1.png);
+}
+
+.tenzing {
+  background-image: url(./images/slide-2.png);
+}
+
 /* ---------IPAD--------- */
 
 @media (min-width: 601px) and (max-width: 1024px) {
+  .header-select {
+    justify-content: space-between;
+  }
+
+  .section {
+    display: none;
+  }
+
+  .icon-menu {
+    display: block;
+  }
+
   .intro {
     height: 500px;
   }
@@ -99,11 +344,44 @@
   .body {
     font-size: 23px;
   }
+
+  .card {
+    height: 500px;
+    padding-top: 34px;
+  }
+
+  .card-title {
+    font-size: 34px;
+  }
+
+  .card-body {
+    font-size: 19px;
+  }
+
+  .card-highlight {
+    font-size: 13px;
+  }
 }
 
 /* ----------IPhone---------- */
 
 @media (max-width: 600px) {
+  .header-select {
+    justify-content: space-between;
+  }
+
+  .section {
+    display: none;
+  }
+
+  .icon-menu {
+    display: block;
+  }
+
+  .info-txt {
+    font-size: 13px;
+  }
+
   .intro {
     height: 500px;
   }
@@ -143,4 +421,63 @@
   .button1 {
     font-size: 14px;
   }
+
+  .cards-container {
+    grid-template-columns: 1fr;
+  }
+
+  .card {
+    height: 500px;
+    padding-top: 32px;
+  }
+
+  .card-title {
+    font-size: 34px;
+  }
+
+  .card-body {
+    font-size: 19px;
+  }
+
+  .card-highlight {
+    font-size: 13px;
+  }
+}
+
+/* -----------------COLORS------------------ */
+
+.white {
+  color: #f5f5f7;
+}
+
+.black {
+  color: #1d1d1f;
+}
+
+.orange {
+  color: #ff4c34;
+}
+
+.green {
+  color: #34a853;
+}
+
+.blue {
+  color: #4285f4;
+}
+
+.pink {
+  color: #a142f4;
+}
+
+.red {
+  color: #f44292;
+}
+
+.yellow {
+  color: #fbbc04;
+}
+
+.darkblue {
+  color: #06c;
 }
