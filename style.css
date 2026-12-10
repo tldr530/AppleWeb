@@ -263,6 +263,30 @@
   font-weight: 400;
 }
 
+.title-with-logo {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.apple-logo-white {
+  width: 29px;
+  height: 34px;
+  background-image: url(./images/apple-white.png);
+  background-size: auto;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.apple-logo-black {
+  width: 29px;
+  height: 34px;
+  background-image: url(./images/apple-black.png);
+  background-size: auto;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
 /* ------------------SLIDE----------------- */
 
 .slide-container {
